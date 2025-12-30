@@ -1,0 +1,18 @@
+React.js + JsonServer => Resume Builder
+
+Features :-
+===========
+    1.step by step information collection for resume Builder
+    2.Real time resume template 
+    3.Resume download after finishing
+    4.Resume building history
+    5.Resume Edit option
+
+* Fist Name
+* Last Name
+* Email 
+* Location 
+* Phone 
+* github Link 
+* LinkedIn Link
+* Portfolio Link
