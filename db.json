@@ -29,6 +29,2305 @@
         "MongoDB"
       ],
       "summery": "i am a good employeee"
+    },
+    {
+      "id": "4271",
+      "personaldata": {
+        "fullname": "sv",
+        "jobtitle": "sfvsf",
+        "location": "vsfvs"
+      },
+      "contactdata": {
+        "phone": "vf",
+        "email": "fsv",
+        "github": "vsfvv",
+        "linkedin": "fsv",
+        "portfolio": "vsf"
+      },
+      "educationaldetails": {
+        "collegename": "ng",
+        "coursename": "gnghn",
+        "university": "gngn",
+        "passoutyear": "bgfb"
+      },
+      "professionaldetails": {
+        "jobtype": "gng",
+        "companyname": "ghn",
+        "companylocation": "ghn",
+        "duration": "nhgn"
+      },
+      "skills": [
+        "Html",
+        "Bootstrap",
+        "Node.js",
+        "Express.Js",
+        "MongoDb"
+      ],
+      "summary": "rnsbmdnbjknduhvuihuvjjehugighsruighouorhguhdgohridjgpiwjeogoweguiuhrgoprjgiorheogpheroighoperjgi"
+    },
+    {
+      "id": "174c",
+      "personaldata": {
+        "fullname": "sfsf",
+        "jobtitle": "sf",
+        "location": "r"
+      },
+      "contactdata": {
+        "phone": "rhtr",
+        "email": "rth",
+        "github": "trhrth",
+        "linkedin": "rth",
+        "portfolio": "htrrth"
+      },
+      "educationaldetails": {
+        "collegename": "rth",
+        "coursename": "rth",
+        "university": "httrh",
+        "passoutyear": "hrth"
+      },
+      "professionaldetails": {
+        "jobtype": "rht",
+        "companyname": "rth",
+        "companylocation": "rth",
+        "duration": "rth"
+      },
+      "skills": [
+        "Node.js",
+        "React.js",
+        "Bootstrap",
+        "Css",
+        "MongoDb",
+        "Angular.js",
+        "JavaScript"
+      ],
+      "summary": "dnfnhrthrhdrthh"
+    },
+    {
+      "id": "0f65",
+      "personaldata": {
+        "fullname": "Rinshad",
+        "jobtitle": "intern",
+        "location": "calicut"
+      },
+      "contactdata": {
+        "phone": "55459785622316",
+        "email": "rinshad@gmail.com",
+        "github": "rinshad@github",
+        "linkedin": "rinshad@linkedin",
+        "portfolio": "rinshad@vercel"
+      },
+      "educationaldetails": {
+        "collegename": "Ibrid",
+        "coursename": "BCA",
+        "university": "SGVU",
+        "passoutyear": "2025"
+      },
+      "professionaldetails": {
+        "jobtype": "intern",
+        "companyname": "reviewbit",
+        "companylocation": "calicut",
+        "duration": "1year"
+      },
+      "skills": [
+        "React.js",
+        "Node.js",
+        "Bootstrap",
+        "Figma",
+        "Tailwind",
+        "Html",
+        "Express.Js",
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "i am a good employeee"
+    },
+    {
+      "id": "4593",
+      "personaldata": {
+        "fullname": "Rinshad",
+        "jobtitle": "intern",
+        "location": "calicut"
+      },
+      "contactdata": {
+        "phone": "55459785622316",
+        "email": "rinshad@gmail.com",
+        "github": "rinshad@github",
+        "linkedin": "rinshad@linkedin",
+        "portfolio": "rinshad@vercel"
+      },
+      "educationaldetails": {
+        "collegename": "Ibrid",
+        "coursename": "BCA",
+        "university": "SGVU",
+        "passoutyear": "2025"
+      },
+      "professionaldetails": {
+        "jobtype": "intern",
+        "companyname": "reviewbit",
+        "companylocation": "calicut",
+        "duration": "1year"
+      },
+      "skills": [
+        "React.js",
+        "Node.js",
+        "Bootstrap",
+        "Figma",
+        "Tailwind",
+        "Html",
+        "Express.Js",
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "i am a good employeee"
+    },
+    {
+      "id": "5bd4",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "ea00",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "2ffe",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "bf16",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "0116",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "3c81",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "3359",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "d780",
+      "personaldata": {
+        "fullname": "wrtwrt",
+        "jobtitle": "erg",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "gerg",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ge"
+    },
+    {
+      "id": "b627",
+      "personaldata": {
+        "fullname": "dfv",
+        "jobtitle": "vfvfvq",
+        "location": "vfvf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "vsfvsfvsf"
+    },
+    {
+      "id": "f378",
+      "personaldata": {
+        "fullname": "dfv",
+        "jobtitle": "vfvfvq",
+        "location": "vfvf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "vsfvsfvsf"
+    },
+    {
+      "id": "d7e6",
+      "personaldata": {
+        "fullname": "dfv",
+        "jobtitle": "vfvfvq",
+        "location": "vfvf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "vsfvsfvsf"
+    },
+    {
+      "id": "7353",
+      "personaldata": {
+        "fullname": "fdggegtrg",
+        "jobtitle": "ergregverv",
+        "location": "verve"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Angular.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "7451",
+      "personaldata": {
+        "fullname": "svsffv",
+        "jobtitle": "sfv",
+        "location": "sfv"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "MongoDb",
+        "Css",
+        "JavaScript",
+        "React.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "c77a",
+      "personaldata": {
+        "fullname": "ssdddd",
+        "jobtitle": "dd",
+        "location": "dd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "22b9",
+      "personaldata": {
+        "fullname": "ergerg",
+        "jobtitle": "rfrergfe",
+        "location": "erg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "29fd",
+      "personaldata": {
+        "fullname": "dfvd",
+        "jobtitle": "dfv",
+        "location": "dfvdfv"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "73ea",
+      "personaldata": {
+        "fullname": "dfvd",
+        "jobtitle": "fvfddfvd",
+        "location": "vdfv"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "Angular.js"
+      ],
+      "summary": "dfvdfv"
+    },
+    {
+      "id": "4c06",
+      "personaldata": {
+        "fullname": "rgr",
+        "jobtitle": "sfs",
+        "location": " xcvsdv"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "53fc",
+      "personaldata": {
+        "fullname": "nfgfn",
+        "jobtitle": "fnfg",
+        "location": "sdcsdcdvs"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "ca98",
+      "personaldata": {
+        "fullname": "Rinshad",
+        "jobtitle": "intern",
+        "location": "calicut"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "Express.Js",
+        "Node.js",
+        "Css"
+      ],
+      "summary": "gaereate"
+    },
+    {
+      "id": "35f9",
+      "personaldata": {
+        "fullname": "rth",
+        "jobtitle": "trhth",
+        "location": "rth"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "MongoDb",
+        "Express.Js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "2b87",
+      "personaldata": {
+        "fullname": "xfv",
+        "jobtitle": "vervev",
+        "location": "er"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "qw",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Angular.js",
+        "Bootstrap",
+        "Figma",
+        "Node.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "1b4d",
+      "personaldata": {
+        "fullname": "svfd",
+        "jobtitle": "dfb",
+        "location": "tj"
+      },
+      "contactdata": {
+        "phone": "jt",
+        "email": "yj",
+        "github": "yj",
+        "linkedin": "jyt",
+        "portfolio": "yj"
+      },
+      "educationaldetails": {
+        "collegename": "tyk",
+        "coursename": "uol",
+        "university": "tj",
+        "passoutyear": "tyj"
+      },
+      "professionaldetails": {
+        "jobtype": "8",
+        "companyname": "8",
+        "companylocation": "86",
+        "duration": "ol"
+      },
+      "skills": [
+        "Express.Js",
+        "React.js",
+        "Bootstrap",
+        "Html",
+        "Angular.js"
+      ],
+      "summary": "i6k6iukyk7kb"
+    },
+    {
+      "id": "4fed",
+      "personaldata": {
+        "fullname": "nf",
+        "jobtitle": "thrt",
+        "location": "trhr"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "ba71",
+      "personaldata": {
+        "fullname": "rlwgmkmet",
+        "jobtitle": "ebmektmkme",
+        "location": "rbdndngng"
+      },
+      "contactdata": {
+        "phone": "metmelmtb",
+        "email": "lmtlmbm",
+        "github": "",
+        "linkedin": "letmble",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "emtemtl",
+        "coursename": "",
+        "university": "etmetmlte",
+        "passoutyear": "mke"
+      },
+      "professionaldetails": {
+        "jobtype": "mktbmk",
+        "companyname": "",
+        "companylocation": "kmbtkm",
+        "duration": ""
+      },
+      "skills": [
+        "MongoDb",
+        "Express.Js",
+        "Html",
+        "Bootstrap",
+        "React.js"
+      ],
+      "summary": ",lmdfkvmkdbllx;f,gmbmkfgmbmoembebeob"
+    },
+    {
+      "id": "77c6",
+      "personaldata": {
+        "fullname": "rg",
+        "jobtitle": "et",
+        "location": "egr"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "9b16",
+      "personaldata": {
+        "fullname": "dfg",
+        "jobtitle": "gtg",
+        "location": "ertg"
+      },
+      "contactdata": {
+        "phone": "erg",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "JavaScript",
+        "MongoDb"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "f071",
+      "personaldata": {
+        "fullname": "rhr",
+        "jobtitle": "rr",
+        "location": "u6"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "1945",
+      "personaldata": {
+        "fullname": "sg",
+        "jobtitle": "sd",
+        "location": "gsd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "c9ce",
+      "personaldata": {
+        "fullname": "ef",
+        "jobtitle": "ef",
+        "location": "ef"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "9432",
+      "personaldata": {
+        "fullname": "dvd",
+        "jobtitle": "sdv",
+        "location": "vd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "9816",
+      "personaldata": {
+        "fullname": "ggg",
+        "jobtitle": "fg",
+        "location": "d"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "ab22",
+      "personaldata": {
+        "fullname": "yujytuj",
+        "jobtitle": "ggbtr",
+        "location": "yujyuj"
+      },
+      "contactdata": {
+        "phone": "y",
+        "email": "juj",
+        "github": "yuj",
+        "linkedin": "yjyj",
+        "portfolio": "yuj"
+      },
+      "educationaldetails": {
+        "collegename": "yuj",
+        "coursename": "jyuj",
+        "university": "uyjuj",
+        "passoutyear": "jyu"
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Css",
+        "MongoDb",
+        "Express.Js",
+        "Node.js",
+        "React.js",
+        "Bootstrap"
+      ],
+      "summary": "mhjmygjjrth"
+    },
+    {
+      "id": "5f8e",
+      "personaldata": {
+        "fullname": "fevdfe",
+        "jobtitle": "ntn",
+        "location": "nt"
+      },
+      "contactdata": {
+        "phone": "tyny",
+        "email": "y",
+        "github": "tyny",
+        "linkedin": "y",
+        "portfolio": "nty"
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "Angular.js",
+        "Html",
+        "React.js",
+        "MongoDb"
+      ],
+      "summary": "dfgdfgdg"
+    },
+    {
+      "id": "fe27",
+      "personaldata": {
+        "fullname": "fvfd",
+        "jobtitle": "dv",
+        "location": "df"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Html",
+        "React.js",
+        "MongoDb",
+        "Angular.js"
+      ],
+      "summary": "fdvfd"
+    },
+    {
+      "id": "e899",
+      "personaldata": {
+        "fullname": "vdv",
+        "jobtitle": "dsvds",
+        "location": "vdsvd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "81d0",
+      "personaldata": {
+        "fullname": "wef",
+        "jobtitle": "wef",
+        "location": "wef"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "Angular.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "dfc4",
+      "personaldata": {
+        "fullname": "sdfs",
+        "jobtitle": "sdsds",
+        "location": "dcsd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Css"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "dbdd",
+      "personaldata": {
+        "fullname": "efe",
+        "jobtitle": "ef",
+        "location": "edcef"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Css",
+        "Angular.js",
+        "Node.js",
+        "React.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "19bf",
+      "personaldata": {
+        "fullname": "yjuyj",
+        "jobtitle": "yuj",
+        "location": "yujjuyjyuj"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "MongoDb"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "17af",
+      "personaldata": {
+        "fullname": "reer",
+        "jobtitle": "erfer",
+        "location": "ferf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "React.js",
+        "Bootstrap",
+        "Html",
+        "Css"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "f396",
+      "personaldata": {
+        "fullname": "Rinshad",
+        "jobtitle": "trtrg",
+        "location": "rtgrtgr"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "Angular.js",
+        "MongoDb",
+        "React.js",
+        "Html",
+        "Bootstrap"
+      ],
+      "summary": ",lmnbbvgx"
+    },
+    {
+      "id": "5a2b",
+      "personaldata": {
+        "fullname": "ddfggdg",
+        "jobtitle": "dtgrtgrthrth",
+        "location": "ghstrhgrth"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Express.Js",
+        "Angular.js",
+        "React.js",
+        "Bootstrap"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "6ca2",
+      "personaldata": {
+        "fullname": "vrv",
+        "jobtitle": "rreferferf",
+        "location": "erferfef"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "MongoDb"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "9694",
+      "personaldata": {
+        "fullname": "ad",
+        "jobtitle": "aedea",
+        "location": "dead"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "Angular.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "6fc2",
+      "personaldata": {
+        "fullname": "sdsd",
+        "jobtitle": "sds",
+        "location": "sdfsdf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "6e23",
+      "personaldata": {
+        "fullname": "wefw",
+        "jobtitle": "efwefwfwe",
+        "location": "fwef"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Css",
+        "Angular.js"
+      ],
+      "summary": "wefwe"
+    },
+    {
+      "id": "f2de",
+      "personaldata": {
+        "fullname": "erag",
+        "jobtitle": "ergeg",
+        "location": "gerge"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Angular.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "3d89",
+      "personaldata": {
+        "fullname": "wegwg",
+        "jobtitle": "wefw",
+        "location": "fwefwef"
+      },
+      "contactdata": {
+        "phone": "we",
+        "email": "fwef",
+        "github": "wef",
+        "linkedin": "fewf",
+        "portfolio": "ewf"
+      },
+      "educationaldetails": {
+        "collegename": "f",
+        "coursename": "weef",
+        "university": "few",
+        "passoutyear": "wef"
+      },
+      "professionaldetails": {
+        "jobtype": "ef",
+        "companyname": "ew",
+        "companylocation": "ef",
+        "duration": "wef"
+      },
+      "skills": [
+        "Html",
+        "React.js",
+        "Express.Js"
+      ],
+      "summary": "wefqwefwefwe"
+    },
+    {
+      "id": "2e33",
+      "personaldata": {
+        "fullname": "ergerg",
+        "jobtitle": "gerge",
+        "location": "rgerg"
+      },
+      "contactdata": {
+        "phone": "gerger",
+        "email": "gerg",
+        "github": "ger",
+        "linkedin": "fxgbfgxnfn",
+        "portfolio": "xfb"
+      },
+      "educationaldetails": {
+        "collegename": "mhjm",
+        "coursename": "hjm,jb",
+        "university": "hngh",
+        "passoutyear": "gcng"
+      },
+      "professionaldetails": {
+        "jobtype": "ktyj",
+        "companyname": "ftj",
+        "companylocation": ",ftkj",
+        "duration": "bjk"
+      },
+      "skills": [
+        "Html",
+        "MongoDb",
+        "React.js",
+        "Node.js"
+      ],
+      "summary": "tykyfhvmfcmyjrjdrj"
+    },
+    {
+      "id": "b7f7",
+      "personaldata": {
+        "fullname": "fwf",
+        "jobtitle": "w",
+        "location": "wfw"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "6313",
+      "personaldata": {
+        "fullname": "fdhhf",
+        "jobtitle": "hfhfh",
+        "location": "hfghf"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "0eef",
+      "personaldata": {
+        "fullname": "rgrt",
+        "jobtitle": "gtg",
+        "location": "retertg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "7c5f",
+      "personaldata": {
+        "fullname": "ttt",
+        "jobtitle": "trt",
+        "location": "gtrgrg"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "58c8",
+      "personaldata": {
+        "fullname": "drtet",
+        "jobtitle": "erter",
+        "location": "ter"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "e8cd",
+      "personaldata": {
+        "fullname": "dsvsdsv",
+        "jobtitle": "sdv",
+        "location": "sdvs"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "a9ed",
+      "personaldata": {
+        "fullname": "wfww",
+        "jobtitle": "efwefwe",
+        "location": "fwefv"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "8604",
+      "personaldata": {
+        "fullname": "tgtg",
+        "jobtitle": "rtgrh",
+        "location": "nmyjm"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Figma",
+        "Angular.js"
+      ],
+      "summary": "nyjn"
+    },
+    {
+      "id": "56f7",
+      "personaldata": {
+        "fullname": "hmn",
+        "jobtitle": "h j",
+        "location": "sdfdsb"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Express.Js",
+        "Node.js"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "4834",
+      "personaldata": {
+        "fullname": "regeg",
+        "jobtitle": "etg",
+        "location": "rhrr"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "8cae",
+      "personaldata": {
+        "fullname": "vb bn h",
+        "jobtitle": "mhj",
+        "location": ",gh,jgghjg"
+      },
+      "contactdata": {
+        "phone": "j,ghj,",
+        "email": "j,h,h",
+        "github": "h,h",
+        "linkedin": "h,h",
+        "portfolio": "j,g,h"
+      },
+      "educationaldetails": {
+        "collegename": "h,",
+        "coursename": "fdntm",
+        "university": "h,h",
+        "passoutyear": "h,"
+      },
+      "professionaldetails": {
+        "jobtype": "kugk",
+        "companyname": "yu",
+        "companylocation": "tf",
+        "duration": "mt"
+      },
+      "skills": [
+        "Figma",
+        "Angular.js",
+        "MongoDb"
+      ],
+      "summary": "jet krsunbree6ub4u"
+    },
+    {
+      "id": "b381",
+      "personaldata": {
+        "fullname": " fgb",
+        "jobtitle": "fbh",
+        "location": "dgn"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "549b",
+      "personaldata": {
+        "fullname": "cv cb",
+        "jobtitle": " bn ",
+        "location": " bn "
+      },
+      "contactdata": {
+        "phone": "vb vb",
+        "email": " cv ",
+        "github": "c ",
+        "linkedin": " cx ",
+        "portfolio": "cv"
+      },
+      "educationaldetails": {
+        "collegename": "mjgjk,",
+        "coursename": "h,j,j,",
+        "university": "ghn",
+        "passoutyear": "fgbd"
+      },
+      "professionaldetails": {
+        "jobtype": "hdthdt",
+        "companyname": "rttbjt",
+        "companylocation": "nffgnd",
+        "duration": "rthb"
+      },
+      "skills": [
+        "Html",
+        "Angular.js",
+        "MongoDb"
+      ],
+      "summary": "tyjtjzdbfbd"
+    },
+    {
+      "id": "181f",
+      "personaldata": {
+        "fullname": "fbdhgn",
+        "jobtitle": "gfnhj",
+        "location": "nhjmjh"
+      },
+      "contactdata": {
+        "phone": "nghn",
+        "email": "nghn",
+        "github": "fg",
+        "linkedin": "g",
+        "portfolio": "ngn"
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Node.js",
+        "MongoDb"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "6827",
+      "personaldata": {
+        "fullname": "wgret",
+        "jobtitle": "rdhryh",
+        "location": "rdthdrth"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": "ee"
+    },
+    {
+      "id": "644c",
+      "personaldata": {
+        "fullname": "vdfv",
+        "jobtitle": "bdfbd",
+        "location": "bdfb"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [
+        "Css"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "b1f5",
+      "personaldata": {
+        "fullname": "dgdg",
+        "jobtitle": "db",
+        "location": "cbcvb"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "8ef2",
+      "personaldata": {
+        "fullname": "xcb",
+        "jobtitle": "cxbxc",
+        "location": "bcxb"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "8675",
+      "personaldata": {
+        "fullname": "ssv",
+        "jobtitle": "vdfvdf",
+        "location": "vdvd"
+      },
+      "contactdata": {
+        "phone": "",
+        "email": "",
+        "github": "",
+        "linkedin": "",
+        "portfolio": ""
+      },
+      "educationaldetails": {
+        "collegename": "",
+        "coursename": "",
+        "university": "",
+        "passoutyear": ""
+      },
+      "professionaldetails": {
+        "jobtype": "",
+        "companyname": "",
+        "companylocation": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
     }
-  ]
+  ],
+  "history": []
 }
